@@ -1,11 +1,26 @@
-# 🌿 Greenify - Ecological Product Landing Page
+# 🌿 Greenify - Ecological Product Landing Page & Dashboard
 
-![License](https://img.shields.io/badge/license-MIT-green.svg)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=flat&logo=vite&logoColor=white)
+![Greenify Banner](https://images.unsplash.com/photo-1542601906990-b4d3fb7d5b43?q=80&w=1200&auto=format&fit=crop)
 
-> **Sustainable Living, Redefined.** A premium, responsive landing page for eco-friendly products.
+> **Sustainable Living, Redefined.** A premium, responsive platform for eco-friendly products, featuring a personal impact dashboard.
+
+## 🌟 Project Highlights
+
+Greenify isn't just a landing page; it's a complete ecosystem for sustainable living.
+
+### 📊 Personal Eco-Dashboard
+Track your daily environmental impact with our intuitive **User Dashboard**. 
+- **Real-time Stats**: visualize your carbon savings, trees planted, and eco-points.
+- **Detailed Profile**: Manage your personal journey, view badges, and share your achievements.
+- **Community Hub**: Connect with like-minded individuals (coming soon!).
+
+### 🔐 Secure & Friendly Login
+Access your account with a beautifully designed Login/Signup flow that welcomes you back to the movement.
+
+### 📱 fully Responsive Design
+Whether you're on a desktop at home or a mobile device on the go, Greenify adapts perfectly to your screen, ensuring a seamless experience.
+
+---
 
 ## 🚀 Features
 
@@ -22,13 +37,6 @@
 - **Styling**: Tailwind CSS 4 (with `@theme` configuration)
 - **Icons**: Lucide React
 - **Routing**: React Router Dom 7
-
-## Design System
-
-The project uses a custom design system defined in css variables:
-- **Primary**: A rich spectrum of greens (`#16a34a` to `#14532d`).
-- **Typography**: `Outfit` for headings, `Inter` for body text.
-- **Animations**: Custom keyframes for `float` and `fade-in-up`.
 
 ## 📦 Installation & Setup
 
@@ -65,7 +73,7 @@ src/
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please feel free to submit a Pull Request.
+We believe in the power of community. Contributions are welcome! Please feel free to submit a Pull Request.
 
 ---
 *Built with 💚 for the planet.*
