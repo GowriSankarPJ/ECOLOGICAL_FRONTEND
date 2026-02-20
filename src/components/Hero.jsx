@@ -30,17 +30,17 @@ const Hero = () => {
                         </p>
 
                         <div className="flex flex-wrap gap-5">
-                            <button className="bg-primary-600 hover:bg-primary-700 text-white px-8 py-4 rounded-full font-bold transition-all shadow-xl shadow-primary-200 flex items-center gap-2 group">
+                            <a href="#products" className="bg-primary-600 hover:bg-primary-700 text-white px-8 py-4 rounded-full font-bold transition-all shadow-xl shadow-primary-200 flex items-center gap-2 group">
                                 Shop Our Collection
                                 <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-                            </button>
+                            </a>
 
-                            <button className="bg-white hover:bg-gray-50 text-primary-900 border border-gray-200 px-8 py-4 rounded-full font-bold transition-all flex items-center gap-2">
+                            <a href="#how-it-works" className="bg-white hover:bg-gray-50 text-primary-900 border border-gray-200 px-8 py-4 rounded-full font-bold transition-all flex items-center gap-2">
                                 <div className="bg-primary-100 p-2 rounded-full">
                                     <Play className="w-4 h-4 fill-primary-600 text-primary-600" />
                                 </div>
                                 How It Works
-                            </button>
+                            </a>
                         </div>
 
                         <div className="mt-12 flex items-center gap-6">

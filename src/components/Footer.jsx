@@ -30,9 +30,14 @@ const Footer = () => {
                     <div className="space-y-6">
                         <h4 className="text-lg font-bold font-outfit text-primary-900">Quick Links</h4>
                         <ul className="space-y-4">
-                            {['Home', 'Shop Products', 'Our Impact', 'About Us', 'Sustainability'].map((link) => (
-                                <li key={link}>
-                                    <a href="#" className="text-gray-500 hover:text-primary-600 transition-colors">{link}</a>
+                            {[
+                                { name: 'Home', href: '/' },
+                                { name: 'Shop Products', href: '#products' },
+                                { name: 'Our Impact', href: '#impact' },
+                                { name: 'About Us', href: '#about' },
+                            ].map((link) => (
+                                <li key={link.name}>
+                                    <a href={link.href} className="text-gray-500 hover:text-primary-600 transition-colors">{link.name}</a>
                                 </li>
                             ))}
                         </ul>
