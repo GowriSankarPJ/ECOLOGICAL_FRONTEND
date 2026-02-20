@@ -37,6 +37,7 @@ Whether you're on a desktop at home or a mobile device on the go, Greenify adapt
 - **Styling**: Tailwind CSS 4 (with `@theme` configuration)
 - **Icons**: Lucide React
 - **Routing**: React Router Dom 7
+- editor vim/vsc
 
 ## 📦 Installation & Setup
 
